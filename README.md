@@ -9,12 +9,12 @@
                                                                               
 ```
 
-[![Checks](https://github.com/jeremedotxyz/fantasia/actions/workflows/checks.yml/badge.svg)](https://github.com/jeremedotxyz/fantasia/actions/workflows/checks.yml)
-[![Python](https://img.shields.io/badge/Python-3.10%2B-65cede?logo=python&logoColor=white)](https://www.python.org/)
-[![Version](https://img.shields.io/badge/version-0.1.0-89a5b3)](https://github.com/jeremedotxyz/fantasia)
-[![Runtime](https://img.shields.io/badge/runtime-standard_library-65cede)](https://github.com/jeremedotxyz/fantasia)
-[![Aesthetic](https://img.shields.io/badge/terminal-truecolor_aesthetic-daaf37)](https://github.com/jeremedotxyz/fantasia)
-[![Validation](https://img.shields.io/badge/validation-test_suite-eda66b)](https://github.com/jeremedotxyz/fantasia/actions)
+[![Checks](docs/assets/badges/pill-checks.svg)](https://github.com/jeremedotxyz/fantasia/actions/workflows/checks.yml)
+[![Python](docs/assets/badges/pill-python.svg)](https://www.python.org/)
+[![Version](docs/assets/badges/pill-version.svg)](https://github.com/jeremedotxyz/fantasia)
+[![Runtime](docs/assets/badges/pill-runtime.svg)](https://github.com/jeremedotxyz/fantasia)
+[![Aesthetic](docs/assets/badges/pill-terminal.svg)](https://github.com/jeremedotxyz/fantasia)
+[![Validation](docs/assets/badges/pill-validation.svg)](https://github.com/jeremedotxyz/fantasia/actions)
 
 [Start here](#-quickstart) · [Architecture](docs/architecture.md) · [Lore & Specs](docs/lore-and-specs.md) · [Operator guide](docs/operator-guide.md)
 
